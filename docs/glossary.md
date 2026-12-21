@@ -13,7 +13,8 @@
 - 存储键与语言标识：`pptop2`、`pptop2_lang`、`zh`、`en`
 - 状态类型与 ID：`none`、`enemy`、`spot`、`boss`、`wall`、`merge`、`build`、`info`、`enemyBusiness`、`enemyPrestige`、`enemyCrank`、`enemyLawn`、`enemyAnti`、`enemySnail`、`enemyCheese`、`business`、`prestige`、`crank`、`lawn`、`anti`、`snail`、`spawn`、`path1`、`path2`、`path3`
 - DOM ID / class / 资源路径：`gameGrid`、`cellInfoTitle`、`infoContainerLore`、`sprites.png`、`calendar_months.png`、`./attributions.html`、`data-i18n-*`
-- 数值缩写与符号：`T`、`D`、`AM`、`e+`、`Infinity`、`x`（倍率，如 `x2`）、`%`、`/`、`${...}`、`\n`、`<br>`、`<span>` 等标签
+- 数值缩写与符号：`T`、`D`、`AM`、`e+`、`x`（倍率，如 `x2`）、`%`、`/`、`${...}`、`\n`、`<br>`、`<span>` 等标签
+- `Infinity` 是玩家可见的等待时间提示，译作“无限”；只在显示层转换，存档里的 `Infinity` 数值不变
 - 第三方/游戏内专有名词（保留原文）：`Tree3`、`Gold & Goblins`、`firefliesalco`、`Pauahtan`、`Uayeb`、`Xibalba`、`KImAloShAnu`、`karESh`、`lunHiral`、`nalokar`、`lankeShInu`、`PPTOP`、`Python`、`Discord`、`Mayan`、`Sigma`、`CPUs`
 - 人名（欧洲姓名采用通行中文音译，见下表；数据键与作者前缀不译）：作者前缀 `Unk:` / `Adv:` / `Cul:` / `Ass:` 格式原样保留
 
@@ -57,6 +58,7 @@
 | Mulch / Value Bonus / Growth Bonus | 覆盖物 / 价值加成 / 生长加成 | 割草机转化 |
 | All Fields Unlocked / Unlock | 全部地块已解锁 / 解锁 | |
 | MAXED | 已满级 | 升级按钮 |
+| Infinity | 无限 | 时间/数值提示；英文模式恢复 `Infinity` |
 | Buy / Buy 1 / Until 10 / Max All | 购买 / 购买 1 / 直至 10 / 全部满级 | |
 | Tickspeed / Dimension / Antimatter / Dimension Boost / Antimatter Galaxies | tick 速度 / 维度 / 反物质 / 维度提升 / 反物质星系 | AM 保留 |
 | ADs produce x faster per Tickspeed upgrade | 每级 tick 速度升级使反物质维度产出提升 x 倍 | |

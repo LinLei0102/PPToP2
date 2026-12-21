@@ -61,7 +61,7 @@ python -m http.server 8766
 ### 已知限制
 
 - `world.js` 原文件为 cp1252 编码，省略号字节 `0x85` 在 UTF-8 页面里会变成 U+FFFD；字典已做兼容映射，不改动上游文件。
-- `Infinity`、`T` / `D` / `AM`、`CPU`、`PPTOP`、`Pauahtan`、`Uayeb`、玛雅历日名、升级键 `tr/gr/ls/lz/ts`、公式符号 `min`/`Tnew`/`Dnew`/`dist` 等按术语表保留原文。
+- `Infinity` 已按玩家反馈译为“无限”（仅显示层；存档数值不变）；`T` / `D` / `AM`、`CPU`、`PPTOP`、`Pauahtan`、`Uayeb`、玛雅历日名、升级键 `tr/gr/ls/lz/ts`、公式符号 `min`/`Tnew`/`Dnew`/`dist` 等按术语表保留原文。
 - 英文模式仅多出语言切换按钮（必需入口）；其余可见文案与原版逐字一致。
 - 致谢页 `attributions.html` 补了 `<meta charset="utf-8">`，否则中文会乱码；作者名、链接、许可文字保持原样。
 
