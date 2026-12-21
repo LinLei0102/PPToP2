@@ -64,6 +64,7 @@ python -m http.server 8766
 - `Infinity` 已按玩家反馈译为“无限”（仅显示层；存档数值不变）；`T` / `D` / `AM`、`CPU`、`PPTOP`、`Pauahtan`、`Uayeb`、玛雅历日名、升级键 `tr/gr/ls/lz/ts`、公式符号 `min`/`Tnew`/`Dnew`/`dist` 等按术语表保留原文。
 - 英文模式仅多出语言切换按钮（必需入口）；其余可见文案与原版逐字一致。
 - 致谢页 `attributions.html` 补了 `<meta charset="utf-8">`，否则中文会乱码；作者名、链接、许可文字保持原样。
+- 剧情中的英文句子、标牌铭文与引语已译中文；自造词、咒语、玛雅地名保留原文；Ix Chel 藏头句保留英文原文并加注中文语义。
 
 ### 验收与许可
 
