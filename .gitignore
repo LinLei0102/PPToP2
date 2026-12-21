@@ -1,0 +1,15 @@
+# Python / Node build caches
+__pycache__/
+*.py[cod]
+node_modules/
+package-lock.json
+
+# Temporary capture / scratch files
+*.log
+*.tmp
+_thumbs/
+.DS_Store
+Thumbs.db
+
+# Editor / OS noise
+*.swp

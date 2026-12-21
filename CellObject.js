@@ -1266,7 +1266,7 @@ class CellObjectInfo extends CellObject {
     const tabBodyLore = this.createElement('div', 'infoContainerLore', gameContainer, 'infoTabBody');
     const tabBodySettings = this.createElement('div', 'infoContainerSettings', gameContainer, 'infoTabBody');
 
-    tabBodyTutorial.innerHTML = CellObjectInfo.tutorialHTML;
+    tabBodyTutorial.innerHTML = I18N.tutorial(CellObjectInfo.tutorialHTML);
 
     ['spot', 'boss', 'info', 'wall', 'build', 'merge', 'lore', 'spawn'].forEach( name => {
       document.querySelectorAll(`.${name}Icon`).forEach( e => {
@@ -1283,8 +1283,10 @@ class CellObjectInfo extends CellObject {
     resetBtn.onclick = () => this.reset();
     exportBtn.onclick = () => this.export();
     importBtn.onclick = () => this.import();
+    I18N.installSettingsSwitch(tabBodySettings);
+    I18N.installSaveFileEnhancement(tabBodySettings);
     const extraText = this.createElement('div', '', tabBodySettings);
-    extraText.innerHTML = `
+    extraText.innerHTML = I18N.extra(`
     <a href='./attributions.html'>Attributions</a> 
     <div>
       Inspirations/references:
@@ -1301,7 +1303,7 @@ class CellObjectInfo extends CellObject {
         <li><a href='https://asteriskman7.github.io/spot-and-boss/'>S.P.O.T. & B.O.S.S.</a></li>
       </ul>
     </div>
-    `;
+    `);
 
     const resetDlg = this.createElement('dialog', 'resetDlg', tabBodySettings, '', 'Are you sure you want to reset?');
     const resetBtnContainer = this.createElement('div', '', resetDlg);
@@ -1378,7 +1380,7 @@ class CellObjectInfo extends CellObject {
           Hid: "Hidden"
         };
         const name = this.createElement('div', '', msgDiv, 'infoLoreName', loreName[loreAuthor]);
-        name.innerHTML = loreName[loreAuthor];
+        name.innerHTML = I18N.html(loreName[loreAuthor]);
         if (loreUnlockArray[dist] || FORCE_UNLOCK) {
           applySprite(msgIcon, `icon${loreAuthor}`);
           msgDiv.onclick = () => this.setLoreViewed(dist);
@@ -3512,7 +3514,7 @@ class CellObjectEnemySnail extends CellObjectEnemy {
 
   showGameEnd() {
     const playTime = this.state.endTime - app.state.gameStart;
-    document.querySelector('#winLore').innerHTML = `${LORE[26].substr(4)}<br>Your total play time was ${this.remainingToStr(playTime)}`;
+    document.querySelector('#winLore').innerHTML = I18N.html(`${LORE[26].substr(4)}<br>Your total play time was ${this.remainingToStr(playTime)}`);
     //document.querySelector('#winContainer').style.display = 'block';
     document.querySelector('#winContainer').showModal();
     document.querySelector('body').classList.add('blur2px');

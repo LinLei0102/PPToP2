@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh">
   <head>
     <meta charset="utf-8">
-    <title>PPToP 2</title>
+    <title data-en="PPToP 2" data-zh="声望三角 2">声望三角 2</title>
     <link rel="icon" href="favicon2.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="index.css">
@@ -11,10 +11,10 @@
     <div id='mainUI'>
       <div id='gameInfoContainer'>
         <div>
-          <span class='bold'>Progress:</span> <span id='gameInfoCompletionEnemies'>?</span>/<span id='gameInfoTotalEnemies'>?</span> Enemies,
-                      <span id='gameInfoCompletionWalls'>?</span>/<span id='gameInfoTotalWalls'>?</span> Walls
-                      <span class='bold'>Play time:</span> <span id='gameInfoPlayTime'></span>
-          <span class='bold'>Points:</span> T: <span id='gameInfoTPoints'>?</span> D: <span id='gameInfoDPoints'>?</span>
+          <span class='bold' data-en='Progress:' data-zh='进度：'>进度：</span> <span id='gameInfoCompletionEnemies'>?</span>/<span id='gameInfoTotalEnemies'>?</span> <span data-en='Enemies,' data-zh='敌人，'>敌人，</span>
+                      <span id='gameInfoCompletionWalls'>?</span>/<span id='gameInfoTotalWalls'>?</span> <span data-en='Walls' data-zh='墙壁'>墙壁</span>
+                      <span class='bold' data-en='Play time:' data-zh='游玩时间：'>游玩时间：</span> <span id='gameInfoPlayTime'></span>
+          <span class='bold' data-en='Points:' data-zh='点数：'>点数：</span> T: <span id='gameInfoTPoints'>?</span> D: <span id='gameInfoDPoints'>?</span>
         </div>
         <div>
         </div>
@@ -40,7 +40,7 @@
       <div id='winImg'></div>
       <div id='winLore'></div>
       <div id='winBCont'>
-        <button id='winBtn'>Close</button>
+        <button id='winBtn' data-en='Close' data-zh='关闭'>关闭</button>
       </div>
     </dialog>
     <dialog id='importContainer'>
@@ -48,7 +48,7 @@
         <textarea id='importText' rows='8' cols='60'></textarea>
       </div>
       <div>
-        <button id='importBtnImport'>Import</button><button id='importBtnClose'>Close</button>
+        <button id='importBtnImport' data-en='Import' data-zh='导入'>导入</button><button id='importBtnClose' data-en='Close' data-zh='关闭'>关闭</button>
       </div>
     </dialog>
     <dialog id='exportContainer'>
@@ -56,13 +56,14 @@
         <textarea id='exportText' rows='8' cols='60'></textarea>
       </div>
       <div>
-        <button id='exportBtnClose'>Close</button>
+        <button id='exportBtnClose' data-en='Close' data-zh='关闭'>关闭</button>
       </div>
     </dialog>
     <img class='hidden' id='sprites' src='./sprites.png'>
     <img class='hidden' id='calendar_months' src='./calendar_months.png'>
     <img class='hidden' id='calendar_numerals' src='./calendar_numerals.png'>
     <img class='hidden' id='calendar_window' src='./calendar_window.png'>
+    <script src='i18n.js'></script>
     <script src='sprites.js'></script>
     <script src='lawnRates.js'></script>
     <script src='CellObject.js'></script>
